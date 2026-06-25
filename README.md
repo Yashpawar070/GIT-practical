@@ -8,6 +8,10 @@ FEATURES:
 - merging
 - Github push
 
+Initializing
+- colne the repository.
+
+- run the application 
 
 
 
